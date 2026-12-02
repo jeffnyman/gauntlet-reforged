@@ -16,6 +16,6 @@
     "preview": "vite preview --host --open"
   },
   "devDependencies": {
-    "vite": "^8.2.0"
+    "vite": "^8.4.0"
   }
 }
